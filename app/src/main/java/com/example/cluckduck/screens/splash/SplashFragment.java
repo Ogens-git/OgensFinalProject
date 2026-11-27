@@ -17,6 +17,9 @@ import com.example.cluckduck.core.BaseFragment;
 
 public class SplashFragment extends BaseFragment<SplashViewModel> {
 
+    public static SplashFragment newInstance(){
+        return new SplashFragment();
+    }
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
