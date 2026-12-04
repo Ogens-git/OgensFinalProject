@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "583977117812",
+    "project_id": "cluckandduck",
+    "storage_bucket": "cluckandduck.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:583977117812:android:24804b30225fbbb2edc921",
+        "android_client_info": {
+          "package_name": "com.example.cluckduck"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCy_1lXm9sYPdbeN3GtqRGLNmJiX92uJ-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

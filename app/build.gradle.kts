@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+    alias(libs.plugins.google.gms.google.services)
 }
 
 android {
@@ -35,6 +36,7 @@ android {
 
 dependencies {
     implementation(libs.appcompat)
+    implementation(libs.firebase.firestore)
     implementation(libs.fragment)
     implementation(libs.legacy.support.v4)
     implementation(libs.lifecycle.livedata.ktx)
